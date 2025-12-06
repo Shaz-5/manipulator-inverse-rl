@@ -37,7 +37,7 @@ One approach to implementing this is the Projection Method Algorithm, which iter
 <p align="center">
   <img src="Results/DDPG/Expert%20Performance.png" width="300" />
   <img src="Results/DDPG/Expert%20Policy.gif" width="350"/>
-  <p align="center">CartPole expert trained using Q learning</p>
+  <p align="center">PandaReach expert trained using DDPG </p>
 </p>
 
 #### Apprentice agents
@@ -73,7 +73,7 @@ One approach to implementing this is the Projection Method Algorithm, which iter
 <p align="center">
   <img src="Results/TD3/Expert%20Performance.png" width="300" />
   <img src="Results/TD3/Expert%20Policy.gif" width="350"/>
-  <p align="center">CartPole expert trained using Q learning</p>
+  <p align="center">PandaReach expert trained using TD3 </p>
 </p>
 
 #### Apprentice agents
