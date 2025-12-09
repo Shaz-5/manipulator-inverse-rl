@@ -94,5 +94,85 @@
     "history_path": "../Results/GAIL/GAIL_History_Run_2.json",
     "plot_path": "../Results/GAIL/GAIL_Performance_Run_2.png",
     "model_path": "./Models/Apprentice_Run_2/"
+  },
+  {
+    "run_idx": 1,
+    "history_path": "../Results/GAIL/GAIL_History_Run_1.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_1.png",
+    "model_path": "./Models/Apprentice_Run_1/",
+    "eval_mean_reward": -2.6,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 2,
+    "history_path": "../Results/GAIL/GAIL_History_Run_2.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_2.png",
+    "model_path": "./Models/Apprentice_Run_2/",
+    "eval_mean_reward": -2.5,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 3,
+    "history_path": "../Results/GAIL/GAIL_History_Run_3.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_3.png",
+    "model_path": "./Models/Apprentice_Run_3/",
+    "eval_mean_reward": -2.4,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 4,
+    "history_path": "../Results/GAIL/GAIL_History_Run_4.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_4.png",
+    "model_path": "./Models/Apprentice_Run_4/",
+    "eval_mean_reward": -4.1,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 5,
+    "history_path": "../Results/GAIL/GAIL_History_Run_5.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_5.png",
+    "model_path": "./Models/Apprentice_Run_5/",
+    "eval_mean_reward": -2.5,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 6,
+    "history_path": "../Results/GAIL/GAIL_History_Run_6.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_6.png",
+    "model_path": "./Models/Apprentice_Run_6/",
+    "eval_mean_reward": -2.0,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 7,
+    "history_path": "../Results/GAIL/GAIL_History_Run_7.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_7.png",
+    "model_path": "./Models/Apprentice_Run_7/",
+    "eval_mean_reward": -2.0,
+    "eval_success_rate": 100.0
+  },
+  {
+    "run_idx": 8,
+    "history_path": "../Results/GAIL/GAIL_History_Run_8.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_8.png",
+    "model_path": "./Models/Apprentice_Run_8/",
+    "eval_mean_reward": -45.1,
+    "eval_success_rate": 10.0
+  },
+  {
+    "run_idx": 9,
+    "history_path": "../Results/GAIL/GAIL_History_Run_9.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_9.png",
+    "model_path": "./Models/Apprentice_Run_9/",
+    "eval_mean_reward": -31.6,
+    "eval_success_rate": 40.0
+  },
+  {
+    "run_idx": 10,
+    "history_path": "../Results/GAIL/GAIL_History_Run_10.json",
+    "plot_path": "../Results/GAIL/GAIL_Performance_Run_10.png",
+    "model_path": "./Models/Apprentice_Run_10/",
+    "eval_mean_reward": -4.2,
+    "eval_success_rate": 100.0
   }
 ]
